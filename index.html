@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de Kenneth Benítez, estudiante de programación web.">
+    <title>Kenneth Benítez | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="navbar contenedor" aria-label="Navegación principal">
+            <a class="logo" href="#inicio">Kenneth<span>.</span></a>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio contenedor" id="inicio">
+            <div class="inicio-texto">
+                <p class="etiqueta">PORTAFOLIO PERSONAL</p>
+                <h1>Hola, soy <span>Kenneth Benítez</span></h1>
+                <h2>Estudiante de programación web</h2>
+                <p class="introduccion">
+                    Me interesa la tecnología, el desarrollo web y la creación de videojuegos.
+                    Actualmente estoy aprendiendo y practicando para mejorar mis habilidades.
+                </p>
+                <a class="boton" href="#proyectos">Conoce mis proyectos</a>
+            </div>
+            <div class="foto-contenedor">
+                <img src="img/perfil.webp" alt="Espacio para la fotografía de Kenneth Benítez" class="foto-perfil">
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro" id="sobre-mi">
+            <div class="contenedor">
+                <p class="etiqueta">CONÓCEME</p>
+                <h2 class="titulo-seccion">Sobre mí</h2>
+                <p class="texto-seccion">
+                    Soy Kenneth Benítez, estudiante interesado en el mundo de la programación y la tecnología.
+                    Me gusta aprender sobre desarrollo web, videojuegos y herramientas digitales.
+                    Mi objetivo es convertirme en programador profesional y, en el futuro, crear mis propios
+                    videojuegos en 3D.
+                </p>
+            </div>
+        </section>
+
+        <section class="seccion contenedor" id="habilidades">
+            <p class="etiqueta">LO QUE ESTOY APRENDIENDO</p>
+            <h2 class="titulo-seccion">Mis habilidades</h2>
+            <div class="habilidades-grid">
+                <article class="tarjeta habilidad">
+                    <div class="icono">H</div>
+                    <h3>HTML</h3>
+                    <p>Utilizo HTML para organizar el contenido y la estructura de las páginas web.</p>
+                </article>
+                <article class="tarjeta habilidad">
+                    <div class="icono">C</div>
+                    <h3>CSS</h3>
+                    <p>Aprendo a diseñar páginas con colores, estilos, Flexbox y CSS Grid.</p>
+                </article>
+                <article class="tarjeta habilidad">
+                    <div class="icono">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Estoy aprendiendo los fundamentos para agregar interactividad a los sitios web.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro" id="proyectos">
+            <div class="contenedor">
+                <p class="etiqueta">TRABAJOS REALIZADOS</p>
+                <h2 class="titulo-seccion">Mis proyectos</h2>
+                <div class="proyectos-grid">
+                    <article class="tarjeta proyecto">
+                        <img src="img/dulce-sabor.svg" alt="Imagen representativa del proyecto Dulce Sabor">
+                        <div class="proyecto-contenido">
+                            <h3>Dulce Sabor</h3>
+                            <p>Página web de una pastelería, pensada para presentar sus productos y servicios.</p>
+                            <span class="tecnologia">HTML · CSS</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta proyecto">
+                        <img src="img/baloncesto.svg" alt="Imagen representativa del proyecto El mundo del baloncesto">
+                        <div class="proyecto-contenido">
+                            <h3>El mundo del baloncesto</h3>
+                            <p>Sitio informativo sobre la historia, las reglas y otros aspectos del baloncesto.</p>
+                            <span class="tecnologia">HTML · CSS</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta proyecto">
+                        <img src="img/videojuego.svg" alt="Imagen representativa de un proyecto de videojuegos">
+                        <div class="proyecto-contenido">
+                            <h3>Videojuegos 3D</h3>
+                            <p>Una idea personal relacionada con mi interés por aprender a crear videojuegos.</p>
+                            <span class="tecnologia">Proyecto personal</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion contenedor" id="contacto">
+            <p class="etiqueta">HABLEMOS</p>
+            <h2 class="titulo-seccion">Contacto</h2>
+            <p class="texto-seccion">Si deseas comunicarte conmigo, puedes dejarme un mensaje en este formulario.</p>
+            <form class="formulario" action="https://formspree.io/f/mrpqnwwq" method="POST">
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="campo">
+                    <label for="asunto">Asunto</label>
+                    <input type="text" id="asunto" name="asunto" placeholder="Motivo del mensaje" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+                </div>
+                <button class="boton boton-enviar" type="submit">Enviar mensaje</button>
+                <p class="nota-formulario">El formulario se conectará con Formspree cuando creemos la cuenta.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>© 2026 Kenneth Benítez · Portafolio personal</p>
+    </footer>
+</body>
+</html>
